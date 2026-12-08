@@ -6,7 +6,7 @@
    "h": 0,
    "s": 0
   },
-  "ann": "",
+  "ann": "Jika mengalami bug atau kendala saat melakukan absensi, segera hubungi Kyel melalui Discord (kyyeld) atau TikTok (kyel.kntl).",
   "awh": "",
   "pr": {
    "flip": 0,
@@ -137,10 +137,15 @@
    1796723124793,
    "Tambah tes 3",
    "owner"
+  ],
+  [
+   1796723178338,
+   "Ubah pengumuman",
+   "owner"
   ]
  ],
  "arch": [],
  "att": {},
  "izin": [],
- "savedAt": "2026-12-08T09:45:31.518Z"
+ "savedAt": "2026-12-08T09:46:24.812Z"
 }
