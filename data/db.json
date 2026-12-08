@@ -1,10 +1,10 @@
 {
  "cfg": {
   "tg": 100,
-  "ev": -30,
+  "ev": -10,
   "st": {
-   "h": 0,
-   "s": 0
+   "s": 0,
+   "h": 0
   },
   "ann": "Jika mengalami bug atau kendala saat melakukan absensi, segera hubungi Kyel melalui Discord (kyyeld) atau TikTok (kyel.kntl).",
   "awh": "",
@@ -147,5 +147,5 @@
  "arch": [],
  "att": {},
  "izin": [],
- "savedAt": "2026-12-08T09:46:24.812Z"
+ "savedAt": "2026-12-08T09:46:38.660Z"
 }
