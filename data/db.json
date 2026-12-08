@@ -3,10 +3,10 @@
   "tg": 100,
   "ev": -10,
   "st": {
-   "s": 0,
-   "h": 0
+   "h": 0,
+   "s": 0
   },
-  "ann": "Jika mengalami bug atau kendala saat melakukan absensi, segera hubungi Kyel melalui Discord (kyyeld) atau TikTok (kyel.kntl).",
+  "ann": "",
   "awh": "",
   "pr": {
    "flip": 0,
@@ -107,18 +107,24 @@
    "id": "p1796723097063",
    "n": "tes 1",
    "r": "h",
+   "note": "",
+   "ph": 0,
    "log": []
   },
   {
    "id": "p1796723112452",
    "n": "tes 2",
    "r": "h",
+   "note": "",
+   "ph": 0,
    "log": []
   },
   {
    "id": "p1796723124792",
    "n": "tes 3",
    "r": "s",
+   "note": "",
+   "ph": 0,
    "log": []
   }
  ],
@@ -142,10 +148,15 @@
    1796723178338,
    "Ubah pengumuman",
    "owner"
+  ],
+  [
+   1796723261599,
+   "Hapus pengumuman",
+   "owner"
   ]
  ],
  "arch": [],
  "att": {},
  "izin": [],
- "savedAt": "2026-12-08T09:46:38.660Z"
+ "savedAt": "2026-12-08T09:47:48.734Z"
 }
