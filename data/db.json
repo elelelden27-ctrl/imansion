@@ -1,0 +1,124 @@
+{
+ "cfg": {
+  "tg": 100,
+  "ev": -30,
+  "st": {
+   "h": 0,
+   "s": 0
+  },
+  "ann": "",
+  "awh": "",
+  "pr": {
+   "flip": 0,
+   "run": 0,
+   "roast": 0,
+   "zzz": 0,
+   "rbw": 0,
+   "tap": 0,
+   "shk": 0
+  },
+  "lk": 0,
+  "mx": 0
+ },
+ "rules": [
+  {
+   "n": "Terlambat menghadiri meeting tanpa alasan",
+   "v": -5
+  },
+  {
+   "n": "Tidak melakukan absensi",
+   "v": -5
+  },
+  {
+   "n": "Tidak aktif di Discord/Map tanpa keterangan",
+   "v": -8
+  },
+  {
+   "n": "Mengabaikan tugas yang diberikan",
+   "v": -10
+  },
+  {
+   "n": "Tidak hadir meeting tanpa izin",
+   "v": -10
+  },
+  {
+   "n": "Tidak menjalankan tanggung jawab sebagai Staff",
+   "v": -15
+  },
+  {
+   "n": "Mengabaikan arahan atau teguran Admin",
+   "v": -15
+  },
+  {
+   "n": "Melanggar peraturan internal Staff",
+   "v": -20
+  },
+  {
+   "n": "Bersikap tidak profesional",
+   "v": -25
+  },
+  {
+   "n": "Aktif di dalam Discord/Map",
+   "v": 2
+  },
+  {
+   "n": "Hadir dalam meeting iMANSION",
+   "v": 2
+  },
+  {
+   "n": "Menyelesaikan tugas tambahan",
+   "v": 4
+  },
+  {
+   "n": "Memberikan solusi atas masalah internal",
+   "v": 4
+  },
+  {
+   "n": "Menyelesaikan tugas yang diberikan",
+   "v": 5
+  },
+  {
+   "n": "Berkontribusi dalam persiapan event",
+   "v": 5
+  },
+  {
+   "n": "Konsistensi aktif selama 10 hari (harus ada bukti)",
+   "v": 8
+  },
+  {
+   "n": "Menghasilkan inovasi yang diterapkan iMANSION",
+   "v": 10
+  },
+  {
+   "n": "Berkontribusi penuh dalam event iMANSION",
+   "v": 10
+  },
+  {
+   "n": "Menyelesaikan tugas/tanggung jawab mendesak",
+   "v": 15
+  },
+  {
+   "n": "Menyalahgunakan jabatan atau wewenang Staff",
+   "v": -30
+  }
+ ],
+ "people": [
+  {
+   "id": "p1796723097063",
+   "n": "tes 1",
+   "r": "h",
+   "log": []
+  }
+ ],
+ "log": [
+  [
+   1796723097063,
+   "Tambah tes 1",
+   "owner"
+  ]
+ ],
+ "arch": [],
+ "att": {},
+ "izin": [],
+ "savedAt": "2026-12-08T09:45:05.610Z"
+}
