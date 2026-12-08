@@ -7,7 +7,7 @@
    "s": 0
   },
   "ann": "",
-  "awh": "",
+  "awh": "https://discord.com/api/webhooks/1579484162019037326/WHHIJ2SdG49H5C68WJ8vVCvOt8T1u3jIBLflArmLRf_IYJSsiWx-b8DxSHhF4aURxzQ9",
   "pr": {
    "flip": 0,
    "run": 0,
@@ -154,10 +154,15 @@
    1796723956346,
    "Hapus pengumuman",
    "owner"
+  ],
+  [
+   1796724102365,
+   "Ubah webhook absensi",
+   "owner"
   ]
  ],
  "arch": [],
  "att": {},
  "izin": [],
- "savedAt": "2026-12-08T10:00:26.061Z"
+ "savedAt": "2026-12-08T10:01:49.138Z"
 }
